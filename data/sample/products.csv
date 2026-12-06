@@ -1,0 +1,36 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+1,Wireless Earbuds,Electronics,Headphones,116.62,74.42
+2,Noise-Cancel Headphones,Electronics,Headphones,98.78,63.67
+3,Sport Earbuds,Electronics,Headphones,244.28,119.14
+4,USB-C Charger,Electronics,Accessories,16.99,9.03
+5,Phone Case,Electronics,Accessories,37.32,16.88
+6,Laptop Sleeve,Electronics,Accessories,57.81,38.35
+7,Power Bank,Electronics,Accessories,57.92,26.58
+8,Fitness Tracker,Electronics,Wearables,184.96,88.98
+9,Smart Watch,Electronics,Wearables,113.89,65.36
+10,Nonstick Pan Set,Home & Kitchen,Cookware,42.77,29.41
+11,Cast Iron Skillet,Home & Kitchen,Cookware,104.94,51.39
+12,Stock Pot,Home & Kitchen,Cookware,186.86,136.44
+13,Air Fryer,Home & Kitchen,Appliances,221.82,116.05
+14,Coffee Maker,Home & Kitchen,Appliances,64.92,40.72
+15,Blender,Home & Kitchen,Appliances,213.59,133.63
+16,Throw Pillow,Home & Kitchen,Decor,56.13,30.14
+17,Table Lamp,Home & Kitchen,Decor,70.89,50.26
+18,Wall Clock,Home & Kitchen,Decor,28.76,18.28
+19,Men's Hoodie,Apparel,Men,93.68,69.07
+20,Men's Running Shoes,Apparel,Men,127.45,63.68
+21,Men's Jacket,Apparel,Men,62.69,36.5
+22,Women's Leggings,Apparel,Women,85.49,63.43
+23,Women's Sneakers,Apparel,Women,22.34,14.99
+24,Women's Rain Jacket,Apparel,Women,152.98,76.45
+25,Yoga Mat,Sports & Outdoors,Fitness,149.2,82.64
+26,Adjustable Dumbbells,Sports & Outdoors,Fitness,268.52,167.79
+27,Resistance Bands,Sports & Outdoors,Fitness,154.7,84.1
+28,2-Person Tent,Sports & Outdoors,Camping,75.14,53.66
+29,Sleeping Bag,Sports & Outdoors,Camping,80.46,36.34
+30,Camping Stove,Sports & Outdoors,Camping,45.94,24.18
+31,Vitamin C Serum,Beauty,Skincare,39.31,22.81
+32,Daily Moisturizer,Beauty,Skincare,52.81,29.66
+33,Sunscreen SPF 50,Beauty,Skincare,34.37,18.62
+34,Hair Dryer,Beauty,Hair Care,27.75,16.55
+35,Argan Oil Shampoo,Beauty,Hair Care,80.16,39.79
